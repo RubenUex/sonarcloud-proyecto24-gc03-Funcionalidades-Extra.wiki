@@ -26,14 +26,17 @@ Se corrigieron cuatro problemas detectados por SonarCloud durante el análisis i
 ### **4.2. Ciclo entre Clases: Etiqueta y EtiquetaDB**
 - **Problema:** Existía una dependencia cíclica entre las clases `Etiqueta` y `EtiquetaDB`, ya que ambas se llamaban mutuamente en sus constructores.
 - **Solución:** Se creó una nueva interfaz llamada `EtiquetaInterface`, que define el método compartido por ambas clases. Esto permitió eliminar la dependencia directa entre ellas.
+- **Enlace a la incidencia** https://sonarcloud.io/project/issues?open=AZOREUCMYWhv7ToSsuaC&id=RubenUex_sonarcloud-proyecto24-gc03-Funcionalidades-Extra
 
 ### **4.3. Ciclo entre Clases: Contenido y ContenidoDB**
 - **Problema:** Un problema similar al anterior se presentó entre las clases `Contenido` y `ContenidoDB`.
 - **Solución:** Se diseñó una interfaz llamada `ContenidoInterface` que abstrae el método común, resolviendo la dependencia cíclica entre ambas clases.
+- **Enlace a la incidencia** https://sonarcloud.io/project/issues?open=AZOREUChYWhv7ToSsuaD&id=RubenUex_sonarcloud-proyecto24-gc03-Funcionalidades-Extra
 
 ### **4.4. Ciclo entre Clases: Like y LikeDB**
 - **Problema:** La misma dependencia cíclica existía entre las clases `Like` y `LikeDB`.
 - **Solución:** Se implementó una interfaz denominada `LikeInterface`, siguiendo el mismo enfoque que en los casos anteriores, para romper la relación cíclica.
+- **Enlace a la incidencia** https://sonarcloud.io/project/issues?open=AZOREUBrYWhv7ToSsuZ1&id=RubenUex_sonarcloud-proyecto24-gc03-Funcionalidades-Extra
 
 ## **5. Merge y Validación en SonarCloud**
 - Una vez implementadas las soluciones, se realizaron las pruebas necesarias para confirmar que no se introdujeron nuevos fallos en el sistema.
@@ -42,5 +45,5 @@ Se corrigieron cuatro problemas detectados por SonarCloud durante el análisis i
 ---
 
 # **Resultados**
-- El análisis de SonarCloud muestra un código más limpio, sin las incidencias críticas inicialmente detectadas.
-- La integración de GitHub Actions asegura que futuros cambios en el repositorio sean evaluados automáticamente, mejorando la mantenibilidad y calidad del proyecto. 
+- El análisis de SonarCloud muestra un código más limpio, sin las incidencias críticas inicialmente detectadas. Como se puede observar en los enlace proporcionados, están marcadas como "Fixed".
+- La integración de GitHub Actions asegura que futuros cambios en el repositorio sean evaluados automáticamente, mejorando la mantenibilidad y calidad del proyecto.
