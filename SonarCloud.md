@@ -7,12 +7,8 @@ El primer paso consistió en realizar un **fork** del repositorio principal de "
 
 ## **2. Configuración de SonarCloud**
 Se configuró **SonarCloud** para habilitar el análisis de calidad de código en el proyecto. Las acciones realizadas fueron:
+- Asignar mi cuenta de Github como una organización a SonarCloud.
 - Creación de un proyecto en la plataforma SonarCloud vinculado al repositorio fork.
-- Configuración del archivo `sonar-project.properties` en el repositorio para definir las propiedades necesarias como:
-  - Clave del proyecto.
-  - Clave de la organización.
-  - URL del servidor de análisis.
-  - Rutas de los archivos fuente.
 
 ## **3. Integración de GitHub Actions**
 Para automatizar el análisis del código, se añadió una **GitHub Action** al repositorio:
