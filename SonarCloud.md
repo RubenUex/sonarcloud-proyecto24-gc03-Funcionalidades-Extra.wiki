@@ -12,7 +12,7 @@ Se configuró **SonarCloud** para habilitar el análisis de calidad de código e
 
 ## **3. Integración de GitHub Actions**
 Para automatizar el análisis del código, se añadió una **GitHub Action** al repositorio:
-- Configuración de un flujo de trabajo en el archivo `.github/workflows/sonarcloud.yml` para ejecutar SonarCloud en cada push y pull request.
+- Configuración de un flujo de trabajo en el archivo `.github/workflows/build.yml` para ejecutar SonarCloud en cada push y pull request.
 - Se incluyeron credenciales de acceso seguras mediante **GitHub Secrets** para autenticar la integración con SonarCloud.
 
 ## **4. Resolución de Incidencias**
