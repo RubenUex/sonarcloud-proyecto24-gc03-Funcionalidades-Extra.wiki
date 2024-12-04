@@ -46,4 +46,5 @@ Se corrigieron cuatro problemas detectados por SonarCloud durante el análisis i
 
 # **Resultados**
 - El análisis de SonarCloud muestra un código más limpio, sin las incidencias críticas inicialmente detectadas. Como se puede observar en los enlace proporcionados, están marcadas como "Fixed".
+- Se puede observar que las incidencias se han reducido desde 154 a 149 (se ha solucionado automáticamente alguna incidencia relativa a importaciones mientras se corregía la dependencia cíclica).
 - La integración de GitHub Actions asegura que futuros cambios en el repositorio sean evaluados automáticamente, mejorando la mantenibilidad y calidad del proyecto.
