@@ -21,6 +21,7 @@ Se corrigieron cuatro problemas detectados por SonarCloud durante el análisis i
 ### **4.1. Clone Implementation**
 - **Problema:** Un método `clone` en el código autogenerado por Swagger presentaba un fallo, sugiriendo el uso de un constructor de copia o una fábrica en su lugar.
 - **Solución:** Se verificó que el método no se utilizaba en ninguna parte del código. Por lo tanto, se eliminó el método sin afectar la funcionalidad de la aplicación.
+- **Enlace a la incidencia** https://sonarcloud.io/project/issues?open=AZORBC3prKKSxwFn7qW2&id=RubenUex_sonarcloud-proyecto24-gc03-Funcionalidades-Extra.
 
 ### **4.2. Ciclo entre Clases: Etiqueta y EtiquetaDB**
 - **Problema:** Existía una dependencia cíclica entre las clases `Etiqueta` y `EtiquetaDB`, ya que ambas se llamaban mutuamente en sus constructores.
